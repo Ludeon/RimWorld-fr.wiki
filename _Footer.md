@@ -1,0 +1,1 @@
+[Aide syntaxe wiki](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown)

@@ -1,1 +1,1 @@
-[Aide syntaxe wiki](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown)
+[Aide syntaxe wiki](https://github.com/jamstatic/jamstatic-fr/wiki/Pense-b%C3%AAte-Markdown) - [Pages official "Help"](https://help.github.com/search/?utf8=%E2%9C%93&q=wiki) (en anglais)

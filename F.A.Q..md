@@ -31,3 +31,5 @@ Serait-il possible d'ajouter quelques codes pour faciliter les traductions ?
 
 - Les HE et HIM nous facilitent grandement la vie mais l'absence de le/la est assez contraignante.
   Les codes en relation se trouvent dans Keyed/Grammar, alors si quelqu'un se sent d'attaque pour rajouter un code s'accordant avec le genre du personnage et retournant le ou la en fonction, ce serait l'idéal.
+
+Si vous avez des questions supplémentaires qui pourraient être intéressantes pour tout un chacun, posez-les ici et moi ou un autre y répondront.

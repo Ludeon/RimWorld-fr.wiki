@@ -6,6 +6,8 @@
 - [Atom.io](https://atom.io/)
 - [Notepad++](https://notepad-plus-plus.org/fr/)
 
+***
+
 ## Resources
 ### Dictionnaire en ligne
 - https://www.linguee.fr/

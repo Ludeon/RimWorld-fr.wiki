@@ -11,5 +11,4 @@
 - Ensuite dans la fenetre de commande MS-DOS vous devez vous placer dans le même dossier qu'où vous avez placé `XML-Comp.exe` - *En 1ère étape* et taper la commande que je vais détailler ci dessus.
 
 - La syntaxe est comme suit : `XML-Comp.exe -original chemin\vers\dossier\cible  -translation chemin\vers\dossier\travail\traduction`
-
-- `XML-Comp.exe -original c:\Games\Steam\steamapps\common\RimWorld\Mods\Core\Languages\English -translation c:\Games\RimWorld.Stuff\RimWorld-fr`
+  - Pour mon installation sur ma machine voici la commande complète que jai utilisé : `XML-Comp.exe -original c:\Games\Steam\steamapps\common\RimWorld\Mods\Core\Languages\English -translation c:\Games\RimWorld.Stuff\RimWorld-fr`

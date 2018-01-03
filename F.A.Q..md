@@ -32,4 +32,8 @@ Serait-il possible d'ajouter quelques codes pour faciliter les traductions ?
 - Les HE et HIM nous facilitent grandement la vie mais l'absence de le/la est assez contraignante.
   Les codes en relation se trouvent dans Keyed/Grammar, alors si quelqu'un se sent d'attaque pour rajouter un code s'accordant avec le genre du personnage et retournant le ou la en fonction, ce serait l'idéal.
 
+Faut-il mettre des majuscules aux titres ?
+
+- Autant que faire se peut, il faut mettre des majuscules aux titres. Ceux-ci peuvent être facilement repérés vu qu'ils comportent "label" dans leur description. Comme par exemple : <Chat.label>Conversation amicale</Chat.label>.
+
 Si vous avez des questions supplémentaires qui pourraient être intéressantes pour tout un chacun, posez-les ici et moi ou un autre y répondront.

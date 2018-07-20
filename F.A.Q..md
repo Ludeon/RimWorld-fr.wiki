@@ -39,6 +39,7 @@ Serait-il possible d'ajouter quelques codes pour faciliter les traductions ?
 
 Faut-il mettre des majuscules aux titres ?
 
-- Après d'intenses discussions, nous avons dans l'ensemble décidé de ne pas mettre de majuscules aux titres ("labels" en anglais) car ceux-ci sont utilisés au sein même des phrases. Comme par exemple : <Chat.label>conversation amicale</Chat.label>.
+- Après d'intenses discussions, nous avons dans l'ensemble décidé de ne pas mettre de majuscules à tous les titres ("labels" en anglais) car ceux-ci sont utilisés au sein même des phrases. Il faudra donc voir au cas par cas. 
+Exemple : <Chat.label>conversation amicale</Chat.label>.
 
 Si vous avez des questions supplémentaires qui pourraient être intéressantes pour tout un chacun, posez-les ici et moi ou un autre y répondront.

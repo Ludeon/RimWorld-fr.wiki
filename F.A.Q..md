@@ -2,8 +2,7 @@
 
 Quelle est la meilleure façon de travailler dans GitHub ?
 
-- Il y a plusieurs moyens de travailler sur GitHub, mais l'idéal reste de travailler sur son propre répertoire, généralement un fork du master. 
-Une fois l'ensemble des modifications que l'on voulait réaliser effectuées, on crée un PR (Pull Request) vers le master qui sera vérifié par tous ceux qui le désirent. Une fois cela fait, le PR est "squash and merge", écrasé et fusionné, pour éviter un historique à rallonge.
+- Il y a plusieurs moyens de travailler sur GitHub, mais l'idéal reste de travailler sur un PR (Pull Request) vers le master qui sera vérifié par tous ceux qui le désirent. Une fois cela fait, le PR est "squash and merge", écrasé et fusionné, pour éviter un historique à rallonge.
 
 Comment avons-nous décidé de gérer le féminin dans les Backstories ?
 

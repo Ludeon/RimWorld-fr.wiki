@@ -61,8 +61,11 @@ Ce code renverra automatiquement le nom de la créature dans la traduction.
 Exemple : <Chat.label>conversation amicale</Chat.label>.~~
    Le majuscule est géré automatiquement par le système de grammaire du jeu mais selon la typographie anglaise. En fraçais, le majuscule ne devrait pas être mis après un deux point ":" (bug à signaler). 
 
-**Comment traduire les tale_noun dans les fichiers TaleDefs**
+**Comment traduire les `tale_noun` et `image` dans les fichiers TaleDefs**
 
- - Les **tale_noun** sont des titres d'oeuvres d'art ou d'objets dans le jeu et ne devraient pas avoir de verbe conjugué au présent. Ils apparaissent dans des phrases comme "Cette oeuvre se réfère à {tale_noun} le {date}". Par exemple, "Cette oeuvre se réfère à Seara soignant un muffalo le 13 decemvier 2227". Les participes passé ou présent fonctionnent bien dans ce contexte.
+ - Les clés `tale_noun` sont des titres d'oeuvres d'art ou d'objets dans le jeu et ne devraient pas avoir de verbe conjugué au présent. Ils apparaissent dans des phrases comme "Cette oeuvre se réfère à {tale_noun} le {date}". Par exemple, "Cette oeuvre se réfère à Seara soignant un muffalo le 13 decemvier 2227". Les participes passé ou présent fonctionnent bien dans ce contexte.
+ - Les clés `image` apparaissent dans des phrases comme "Cet {objet} est gravé d'une image illustrant {image} tandis que ...". Par exemple, "Ce sarcophage est est gravé d'une image illustrant Jake propulsé vers les étoiles tandis que...". Les participes passé ou présent fonctionnent bien aussi dans ce contexte.
+ - Ces clés ne commencent pas par un majuscule.
+ - les `circumstance_phrase` ne finissent pas avec un point. Les `desc_sentence` finissent toujours avec un point. Dans le doute, se référer au texte en anglais.
 
 Si vous avez des questions supplémentaires qui pourraient être intéressantes pour tout un chacun, posez-les ici et moi ou un autre y répondront.

@@ -8,30 +8,34 @@
 
 - ~~Nous avons décidé de mettre à la fois le masculin et le féminin dans chacune d'entre elles.
   Seuls les titres courts échappent à la règle, pour qu'ils restent courts justement.
-  (A discuter, peut-être à l'avenir mettra-t-on aussi les titres longs au masculin uniquement)~~ MAJ 29/10/2018: Les titres longs et courts ont maintenant des tags spécifiques au masculin et féminin. Les descriptions peuvent détecter le genre du personnage à l'aide de tags spéciaux du type `{PAWN_gender ? A : B : C}`: A if male, B if female, C if neuter.  
+  (A discuter, peut-être à l'avenir mettra-t-on aussi les titres longs au masculin uniquement)~~ MAJ 29/10/2018: Les titres longs et courts ont maintenant des tags spécifiques au masculin et féminin. Les descriptions peuvent détecter le genre du personnage à l'aide de tags spéciaux du type `{PAWN_gender ? A : B }` ou `{PAWN_gender ? A : B : C}`: A if male, B if female, C if neuter.  
 
 **Comment cela se traduit-il réellement ?**
 
-- Les "il/elle" sont remplacés par le code "[PAWN_pronoun]" qui s'adapte au genre du personnage.
-  Lorsqu'il sagit de "Il/Elle" au début d'une phrase, ce sera par "[PAWN_pronoun]" aussi.  
-- Les "lui/elle" sont remplacés par le code "[PAWN_objective]".
+- Les "il/elle" (en anglais, he/she) sont remplacés par le code "[PAWN_pronoun]" qui s'adapte au genre du personnage.
+  Lorsqu'il sagit de "Il/Elle" au début d'une phrase, ce sera par "[PAWN_pronoun]" aussi. Le majuscule est géré automatiquement par le système de grammaire du jeu.  
+- Les "lui/elle"  (en anglais, him/her) sont remplacés par le code "[PAWN_objective]".
   Lorsqu'une majuscule est requise, par "[PAWN_objective]" aussi.  
 - ~~Les féminins ne se traduisant que par une modification d'une lettre comme "sauvé(e)" seront mis entre parenthèses.~~  
 - ~~Les féminins modifiant plus d'une lettre comme "animateur/rice" seront mis en parallèle avec le masculin et séparés par "/"~~
-- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du personnage. Dans chaque fichier, il faut se référer à l'anglais pour savoir si on utilise des accolades `{...}` ou des `[...]`.
+- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du personnage avec le test `{PAWN_gender ? ...}` ou `{X_gender ? ...}` (ici, `X` est un exemple correspondant à un numero d'argument dans le texte généré : 0, 1, 2, etc.). Dans chaque fichier, il faut se référer à l'anglais pour savoir si on utilise des accolades `{...}` ou des `[...]`.
 
 **Y a-t-il des astuces pour éviter de surcharger une traduction à cause du féminin ?**
 
-- Privilégier au maximum les noms mixtes et éviter autant que possible les tournures de phrase comprenant des "le/la".
+- Privilégier au maximum les noms mixtes et éviter autant que possible les tournures de phrase comprenant des "le/la". Au besoin, **ce cas peut se résoudre pour un personnage, un animal ou un objet** par un test `{PAWN_gender ? ...}`, `{0_gender ? ...}` ou plus généralement `{X_gender ? ...}`, `X` se référant à l'argument correspondant dans le texte en anglais.
+- les pronoms "le/la" comme dans "je **le/la** capture comme prisonnier" a besoin de ce système.
+- les pronoms "l'/les" comme dans "je **l'** aide" s'écrivent directement car ils sont invariants.
+- Les articles définis "le/la/l'/les" devraient normalement être résolus automatiquement par le système dans le jeu, de même pour les articles indéfinis "un/une/des".
+- Le module "LanguageWorker" dans le jeu peut transformer automatiquement certaines chaînes de caractère pour les elisions (`le <voyelle> -> l'`, `de le -> du`, etc.).
 
 **Comment traduire les "[PAWN_possessive]" (anciennement HIS et HISCAP) ?**
 
 - Les HIS et HISCAP découlent des règles de la langue anglaise qui veulent qu'un déterminant possessif s'accorde avec son possesseur. En français, nous n'avons pas ce problème, le déterminant s'accordant avec le nom auquel il se rapporte. Les HIS et HISCAP seront donc traduits par "son/sa/ses" en fonction du nom considéré.
-- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du mot considéré à condition de mettre en place dans le répertoire Strings un dictionnaire/liste des mots masculins, féminins, pluriels etc. Dans cette version française, si un fichier contient le tag `[..._possessive]`, c'est **une erreur**...
+- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du mot considéré par un test `{X_gender ? ...}` à condition de mettre en place dans le répertoire Strings un dictionnaire/liste des mots masculins, féminins, pluriels etc. Dans cette version française, si un fichier contient le tag `[..._possessive]`, c'est **une erreur**...
 
 **Comment utiliser le nom d'une créature (colon ou autre) dans une traduction ?**
 
-- Pour se faire, il convient d'insérer le code [PAWN_nameDef] là où l'on désire voir le nom apparaître.
+- Pour ce faire, il convient d'insérer le code [PAWN_nameDef] là où l'on désire voir le nom apparaître.
 Ce code renverra automatiquement le nom de la créature dans la traduction.
 - MAJ 29/10/2018: dans le système de grammaire de la version B19 et 1.0 de RimWorld, il y a aussi :
   - {0_nameFull}: John Doe, a cat, a dog (full name if possible, otherwise indefinite form of the pawn kind)
@@ -41,7 +45,9 @@ Ce code renverra automatiquement le nom de la créature dans la traduction.
   - {0_definite}: John, the cat, the dog (short name if possible, otherwise definite form of the pawn kind)
   - {0_nameDef}: John, the cat, the dog (short name if possible, otherwise definite form of the pawn kind)
   - {0_indefinite}: John, a cat, a dog (short name if possible, otherwise indefinite form of the pawn kind)
-  - {0_nameIndef}: John, a cat, a dog (short name if possible, otherwise indefinite form of the pawn kind)
+  - {0_nameIndef}: John, a cat, a dog (short name if possible, otherwise indefinite form of the pawn kind).
+ 
+  Dans ce cas, les articles définis "le/la/l'" (le chien, la chatte, l'éléphant, le bras, la jambe) ou indéfinis "un/une" devraient s'adapter automatiquement, ici aussi **à condition de mettre en place dans le répertoire Strings un dictionnaire/liste des mots masculins et féminins**.
 
 **Serait-il possible d'ajouter quelques codes pour faciliter les traductions ?**
 
@@ -51,8 +57,9 @@ Ce code renverra automatiquement le nom de la créature dans la traduction.
 
 **Faut-il mettre des majuscules aux titres ?**
 
-- Après d'intenses discussions, nous avons dans l'ensemble décidé de ne pas mettre de majuscules à tous les titres ("labels" en anglais) car ceux-ci sont utilisés au sein même des phrases. Il faudra donc voir au cas par cas. 
-Exemple : <Chat.label>conversation amicale</Chat.label>.
+- ~~Après d'intenses discussions, nous avons dans l'ensemble décidé de ne pas mettre de majuscules à tous les titres ("labels" en anglais) car ceux-ci sont utilisés au sein même des phrases. Il faudra donc voir au cas par cas.
+Exemple : <Chat.label>conversation amicale</Chat.label>.~~
+   Le majuscule est géré automatiquement par le système de grammaire du jeu mais selon la typographie anglaise. En fraçais, le majuscule ne devrait pas être mis après un deux point ":" (bug à signaler). 
 
 **Comment traduire les tale_noun dans les fichiers TaleDefs**
 

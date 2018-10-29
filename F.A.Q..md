@@ -68,4 +68,29 @@ Exemple : <Chat.label>conversation amicale</Chat.label>.~~
  - Ces clés ne commencent pas par un majuscule.
  - les `circumstance_phrase` ne finissent pas avec un point. Les `desc_sentence` finissent toujours avec un point. Dans le doute, se référer au texte en anglais.
 
+**Vérification de l'orthographe et des règles grammaticale**
+
+Le français a des règles très précises, mais parfois difficiles à retenir. Heureusement, il y a suffisamment de sites internet disponibles en cas de doute. Les plus faciles d'accès :
+ - [wiktionnaire](https://fr.wiktionary.org/wiki/Wiktionnaire:Page_d%E2%80%99accueil). Pour vérifier rapidement l'orthographe d'un mot, donne aussi les déclinaisons masc/fem/pluriel et orthographes alternatifs, à combiner avec les autres dictionnaires en ligne. 
+ - [DeepL](https://www.deepl.com/translator). En mettant la phrase en anglais et en remplaçant les tags [PAWN_pronoun] au féminin (she, her), le traducteur DeepL est suffisamment bon pour l'orthographe et le grammaire, avec l'accord qu'il faut, même si de temps en temps ce n'est pas tout à fait correct. De plus, il propose des alternatives à la traduction, mots synonymes etc.
+
+**Quel est l'univers de RimWorld**
+
+Cliquez sur le lien [Diégèse de la fiction](https://docs.google.com/document/d/1fUO3KKbAbTxMP1lqphnnodY0NPoOVblCUkDw-54MDUc/pub) sur le côté droit du jeu pour obtenir plus d'information sur le contexte de la traduction. Quelques extraits en anglais :
+
+- _World types_. The states a planet can be in are colloquially grouped as follows:
+
+  - **Deadworlds** : Planets which have not been significantly contacted by humans. Generally not inhabitable. All planets are like this before people arrive for the first time.
+  - **Animal worlds** : Planets with no people. Either everyone died, or the planet was seeded with plant and animal life by terraforming robots and nobody arrived.
+  - **Medieval worlds**: Similar to Earth from the agricultural revolution until the industrial revolution. Social structures are usually feudal or imperial. Planets can stay in this state for millennia.
+  - **Steamworlds**: Similar to Earth in the 19th century. Often this state is short-lived, as societies develop into midworlds, but it can be very stretched out depending on culture and government structure.
+  - **Midworlds**: Worlds whose people have mastered flight, but not cheap interplanetary travel. Earth is in this stage in the 21st century.
+  - **Urbworlds**: Super-high density planets dominated by cities. Urbworlds’ population growth outstripped their social and technological development, so they tend to be overcrowded, polluted, violent places. The people here are often callous towards strangers. This is often the outcome for midworlds that see their demographic transition into lower birth reversed by dysgenic reproduction patterns.
+  - **Glitterworlds**: The most technologically advanced societies that can be led by humans. Swaddled in comforts by the strong arms of technology, glitterworlds are the peak of recognizable human society in terms of art, health, and generous human rights. Common people from these planets often lack grit and are very trusting in people and technology.
+  - **Rimworlds**: Planets lacking in strong central government and low in population density. These places tend to hover around the industrial level of technology or lower. Because they’re not homogenized by a central government, they tend to see a lot of interaction between people of different technology levels, as travelers crashland or ancient communities stumble out of their cryptosleep vaults. These planets are often at the rim of known space, hence the name.
+  - **Toxic worlds**: Worlds destroyed by pollution, chemical or nuclear warfare, but still inhabitable at a low level, with sufficient technology.
+  - **Glassworlds**: Worlds utterly destroyed by high-energy weapons of mass destruction. They’re nicknamed ‘marbles’ because their surfaces have been “glassed”. Nuclear weapons aren’t enough to glass a planet, so this level of destruction is rare. On some of these worlds, people can walk outdoors for a time without dying. None of them harbor permanent life bigger than a paramecium.
+  - **Transcendent worlds**: It’s a stretch to call these entities worlds, since they resemble giant computers more than they resemble planets. The mechanics of these planets is mysterious, but many scholars believe transcendents are the outcome a sovereign archotech decides to incorporate a whole planet into itself. More on this later.
+  - **Other worlds**: Beyond these categories, there are many exceptional planets in strange states created by their peculiar social and technological evolutions. Given the scale and age of the universe, there is a lot of time and space for a lot of very strange situations to develop. 
+
 Si vous avez des questions supplémentaires qui pourraient être intéressantes pour tout un chacun, posez-les ici et moi ou un autre y répondront.

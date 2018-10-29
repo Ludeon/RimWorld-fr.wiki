@@ -12,7 +12,9 @@
 #### Traducteur automatique "nouvelle génération"
 - [DeepL](https://www.deepl.com/translator) - _Comme tout traducteur automatique il ne faut pas compter dessus aveuglement et toujours relire, mais j'ai été très surpris - *dans le bon sens* - par les tournures de phrases qu'utilisaient cet outil_
 #### Dictionnaire en ligne
-- [Linguee](https://www.linguee.fr/) - _Pratique il affiche une traduction du mot recherché en contexte depuis de "vrais textes"_
+- [Linguee](https://www.linguee.fr/) - _Pratique, il affiche une traduction du mot recherché en contexte depuis de "vrais textes"_
+#### Trouver des synonymes
+- [www.dictionnaire-synonyme.com](https://www.dictionnaire-synonyme.com/synonymes/) - _Permet d'affiner la traduction avec le mot qu'il faut dans le contexte de la phrase à traduire_
 
 ***
 ***

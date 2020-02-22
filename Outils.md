@@ -4,8 +4,8 @@
 - [Atom.io](https://atom.io/)
 - [Notepad++](https://notepad-plus-plus.org/fr/)
 #### Spécifique à Rimworld
-- [[XML-Comp|Utiliser-XML-Comp]] - _Outil en ligne de commande permettant de générer automatiquement les nouvelles lignes à traduire après chaque mise à jours par comparaison avec le dossier de langage `English`_
-- [RimTrans](https://github.com/RimWorld-zh/RimTrans) __*__
+- ~~[[XML-Comp|Utiliser-XML-Comp]] - _Outil en ligne de commande permettant de générer automatiquement les nouvelles lignes à traduire après chaque mise à jours par comparaison avec le dossier de langage `English`_~~
+- ~~[RimTrans](https://github.com/RimWorld-zh/RimTrans) __*__~~
 ***
 
 ## Ressources

@@ -18,13 +18,17 @@ Les meilleurs choix sont ceux qui permettent d'éditer les différences directem
 - WinMerge
 - [kdiff3](http://kdiff3.sourceforge.net/). Mon préféré, toujours puissant et "indémodable" (chacun ses goûts :smile:)
 - [Diffuse](http://diffuse.sourceforge.net/). Outil léger mais essayez par exemple la commande `diffuse -r master Keyed/Misc_Gameplay.xml` (ou `diffuse -s --revision master */*.xml`).
+
 etc.
 
 #### Gérer git
 - GitHuB desktop
-- GitKraken
+- GitKraken. puissant, dommage que la résolution des conflits soit payant.
 - gitk/git-gui
+
 etc.
+
+Si vous vous sentez limité avec ces logiciels, la ligne de commande `git` peut faire **tout ce que vous voulez**. Une fusée contre une Punto.
 
 #### Spécifique à Rimworld
 Les outils pour mettre à jour les fichiers de traduction sont intégrés dans le jeu depuis RW version B19.

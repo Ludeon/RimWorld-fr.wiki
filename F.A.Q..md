@@ -6,6 +6,14 @@
 - **Branche de développement actuelle** : unstable (pour RimWorld 1.1)
 - Branche stable : master (pour RimWorld 1.0)
 - Branche old : B19 (pour RimWorld version B19)
+- Si vous faites partie de l'organisation Ludeon, vous pouvez pousser directement vos modifications. Vérifiez
+  auparavant qu'elles ne contiennent pas d'erreur.
+
+**Comment vérifier les modifications ?**
+Les vérifier dans le jeu : il y a un `debug mod` que vous pouvez activer et qui permet de déclencher tous les
+événements et tous les objets possibles du jeu immédiatement. Avec un peu d'experience, c'est très utile : essayez
+de générer `Make colony (full)`...
+[[Notes/images/debugmode.png]]
 
 **Comment avons-nous décidé de gérer le féminin dans les Backstories ?**
 

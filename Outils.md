@@ -1,9 +1,31 @@
 ## Outils
+
+Vous pouvez utiliser l'interface web de GitHub pour éditer les modifications, mais il est plus confortable
+d'utiliser un logiciel dédié : un éditeur de texte, un comparateur de fichiers pour voir les différences entre
+les commits et les fusionner, et un outil pour dialoguer avec git/GitHub.
+
+Pour faire tout çà en même temps, Visual Studio Code a été indiqué sur le forum [https://ludeon.com/forums/index.php?topic=2933.0](https://ludeon.com/forums/index.php?topic=2933.0), mais vous avez le choix.
+
 #### Éditeur de texte compatible XML
 - [SublimeText](https://www.sublimetext.com/)
 - [Atom.io](https://atom.io/)
 - [Notepad++](https://notepad-plus-plus.org/fr/)
+
+#### Comparateur de fichiers
+Les meilleurs choix sont ceux qui permettent d'éditer les différences directement, et qui sont automatiquement gérés par git en les configurant avec `git config --global merge.tool XXX` et `git config --global diff.tool XXX`. Vous avez le [choix](https://stackoverflow.com/questions/137102/whats-the-best-visual-merge-tool-for-git#137141) ici aussi, des outils bien pro à ceux assez simple : 
+
+- [Meld](http://meldmerge.org/)
+- [kdiff3](http://kdiff3.sourceforge.net/)
+- [Diffuse](http://diffuse.sourceforge.net/). Outil léger mais essayez par exemple la commande `diffuse -r master Keyed/Misc_Gameplay.xml` (ou `diffuse -s --revision master */*.xml`). 
+
+#### Gérer git
+- GitHuB desktop
+- GitKraken
+- gitk/git-gui
+etc.
+
 #### Spécifique à Rimworld
+Les outils pour mettre à jour les fichiers de traduction sont intégrés dans le jeu depuis RW version B19.
 - ~~[[XML-Comp|Utiliser-XML-Comp]] - _Outil en ligne de commande permettant de générer automatiquement les nouvelles lignes à traduire après chaque mise à jours par comparaison avec le dossier de langage `English`_~~
 - ~~[RimTrans](https://github.com/RimWorld-zh/RimTrans) __*__~~
 ***

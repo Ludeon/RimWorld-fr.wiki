@@ -15,8 +15,10 @@ Pour faire tout çà en même temps, Visual Studio Code a été indiqué sur le 
 Les meilleurs choix sont ceux qui permettent d'éditer les différences directement, et qui sont automatiquement gérés par git en les configurant avec `git config --global merge.tool XXX` et `git config --global diff.tool XXX`. Vous avez le [choix](https://stackoverflow.com/questions/137102/whats-the-best-visual-merge-tool-for-git#137141) ici aussi, des outils bien pro à ceux assez simples et gratuits : 
 
 - [Meld](http://meldmerge.org/)
-- [kdiff3](http://kdiff3.sourceforge.net/)
-- [Diffuse](http://diffuse.sourceforge.net/). Outil léger mais essayez par exemple la commande `diffuse -r master Keyed/Misc_Gameplay.xml` (ou `diffuse -s --revision master */*.xml`). 
+- WinMerge
+- [kdiff3](http://kdiff3.sourceforge.net/). Mon préféré, toujours puissant et "indémodable" (chacun ses goûts :smile:)
+- [Diffuse](http://diffuse.sourceforge.net/). Outil léger mais essayez par exemple la commande `diffuse -r master Keyed/Misc_Gameplay.xml` (ou `diffuse -s --revision master */*.xml`).
+etc.
 
 #### Gérer git
 - GitHuB desktop

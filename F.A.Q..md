@@ -17,6 +17,18 @@ de générer `Make colony (full)`...
 
 ![](https://raw.githubusercontent.com/Ludeon/RimWorld-fr/unstable/Notes/images/debugmode.png)
 
+**Comment configurer mon système pour que les fichiers modifiés se voient directement dans le jeu ?**
+
+Vous n'avez pas besoin de copier/coller des fichiers partout. Voir le paragraphe à la fin de cette [page](https://github.com/Ludeon/RimWorld-fr/wiki/R%C3%A9cup%C3%A9rer-les-nouveaux-fichiers-%C3%A0-traduire) pour un exemple de configuration.
+
+**Où se trouvent les phrases à modifier ?**
+
+Dans le jeu, les phrases non traduites se voient : en anglais avec des caractères bizarres.
+* Chercher les TODO dans tous les répertoires de la langue à traduire. Un bon éditeur de texte vous permet de le faire facilement.
+* Trouver les changements de phrases en anglais à répercuter au français : ils ne sont pas signalés avec des TODO. Faites une comparaison de la branche de développement et la dernière version (actuellement `git difftool -y master unstable`). Voir les [outils](https://github.com/Ludeon/RimWorld-fr/wiki/Outils) pour afficher ces différences.
+* Modifier une phrase, un orthographe etc. si vous constatez das le jeu que çà ne colle pas. Recherchez le texte correspondant dans le répertoire de langue concernée.
+* Un nouveau terme, un nouvel objet : vérifiez en recherchant dans tous les fichiers si çà n'a pas déjà été traduit (pour garder une cohérence des termes utilisés), si non, créez une discussion à ce sujet.
+
 **Comment avons-nous décidé de gérer le féminin dans les Backstories ?**
 
 - ~~Nous avons décidé de mettre à la fois le masculin et le féminin dans chacune d'entre elles.

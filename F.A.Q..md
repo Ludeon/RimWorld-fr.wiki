@@ -13,7 +13,7 @@
 Les vérifier dans le jeu : il y a un `debug mod` que vous pouvez activer et qui permet de déclencher tous les
 événements et tous les objets possibles du jeu immédiatement. Avec un peu d'experience, c'est très utile : essayez
 de générer `Make colony (full)`...
-![](Notes/images/debugmode.png)
+![](https://raw.githubusercontent.com/Ludeon/RimWorld-fr/unstable/Notes/images/debugmode.png)
 
 **Comment avons-nous décidé de gérer le féminin dans les Backstories ?**
 

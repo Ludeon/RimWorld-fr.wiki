@@ -3,11 +3,11 @@
 **Quelle est la meilleure façon de travailler dans GitHub ?**
 
 - Il y a plusieurs moyens de travailler sur GitHub, mais l'idéal reste de travailler sur un PR (Pull Request) vers ~~le master~~ **la branche de développement** qui sera vérifiée par tous ceux qui le désirent. Une fois cela fait, le PR est "squash and merge", écrasé et fusionné, pour éviter un historique à rallonge.
+- Si vous faites partie de l'organisation Ludeon, vous pouvez pousser directement vos modifications. Vérifiez
+  auparavant qu'elles ne contiennent pas d'erreur.
 - **Branche de développement actuelle** : unstable (pour RimWorld 1.1)
 - Branche stable : master (pour RimWorld 1.0)
 - Branche old : B19 (pour RimWorld version B19)
-- Si vous faites partie de l'organisation Ludeon, vous pouvez pousser directement vos modifications. Vérifiez
-  auparavant qu'elles ne contiennent pas d'erreur.
 
 **Comment vérifier les modifications ?**
 

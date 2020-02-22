@@ -41,6 +41,4 @@ Les outils pour mettre à jour les fichiers de traduction sont intégrés dans l
 - [www.dictionnaire-synonyme.com](https://www.dictionnaire-synonyme.com/synonymes/) - _Permet d'affiner la traduction avec le mot qu'il faut dans le contexte de la phrase à traduire_
 
 ***
-***
-***
 __*__ _Je vais préparer un petit topo explicatif pour l'installation et la manip' de **RimTrans** comme avec XML-Comp_

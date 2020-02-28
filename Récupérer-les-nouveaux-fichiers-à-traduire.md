@@ -15,7 +15,9 @@ la manière suivante :
 
 ### Configurer les fichiers pour GitHub et RimWorld en même temps : 
  
-**Astuce** : Créez un sous-répertoire `RimWorld/Data/Core/Languages/RimWorld-fr` qui est un **lien symbolique** vers le répertoire ZZZ git clone du github  RimWorld-fr. L'avantage c'est qu'on modifie à un seul endroit (dans RimWorld-fr), le jeu récupère ou modifie du même endroit, on peut tester les modifs dans le jeu rapidement, on peut tester différentes branches RW B19/1.0/1.1 (avec un `git checkout branche-a-tester`) et on peut envoyer les commits sur GitHub directement.
+**Astuce** : Créez un sous-répertoire `RimWorld/Data/Core/Languages/RimWorld-fr` qui est un **lien symbolique** vers le répertoire ZZZ git clone du github  RimWorld-fr. L'avantage c'est qu'on modifie à un seul endroit (dans RimWorld-fr), le jeu récupère ou modifie du même endroit, on peut tester les modifs dans le jeu rapidement, on peut tester différentes branches RW B19/1.0/1.1 (avec un `git checkout branche-a-tester`) et on peut envoyer les commits sur GitHub directement. EDIT 28/02/2020 Deux liens symboliques sont à créer avec l'arrivée de Royalty DLC, en supposant que votre dépôt est dans le répertoire ZZZ et que vous avez chois la langue "RimWorld-fr dans le jeu" :
+* `RimWorld/Data/Core/Languages/RimWorld-fr` vers `ZZZ/Core`
+* `RimWorld/Data/Royalty/Languages/RimWorld-fr` vers `ZZZ/Royalty`
 
 **Sautez les étapes 5 et 6** si vous voulez juste la configuration mais pas la mise-à-jour des fichiers.
 

@@ -7,7 +7,8 @@
 - Si vous faites partie de l'organisation Ludeon, vous pouvez pousser directement vos modifications. Vérifiez
   auparavant qu'elles ne contiennent pas d'erreur.
 - **Branche de développement actuelle** : unstable (pour RimWorld 1.1)
-- Branche stable : master (pour RimWorld 1.0)
+- Branche master : pour RimWorld 1.1 (textes suffisamment vérifiés)
+- Branche RW1.0 : pour RimWorld 1.0
 - Branche old : B19 (pour RimWorld version B19)
 </details>
 

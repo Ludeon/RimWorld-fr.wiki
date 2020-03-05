@@ -70,7 +70,17 @@ Dans le jeu, les phrases non traduites se voient : en anglais avec des caractèr
 <details>
 
 - Les HIS et HISCAP découlent des règles de la langue anglaise qui veulent qu'un déterminant possessif s'accorde avec son possesseur. En français, nous n'avons pas ce problème, le déterminant s'accordant avec le nom auquel il se rapporte. Les HIS et HISCAP seront donc traduits par "son/sa/ses" en fonction du nom considéré.
-- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du mot considéré par un test `{X_gender ? ...}` à condition de mettre en place dans le répertoire Strings un dictionnaire/liste des mots masculins, féminins, pluriels etc. Dans cette version française, si un fichier contient le tag `[..._possessive]`, c'est **une erreur**...
+- MAJ 29/10/2018: le système de grammaire de la version B19 et 1.0 de RimWorld est maintenant capable de résoudre le genre du mot considéré par un test `{X_gender ? ...}` à condition de mettre en place dans le répertoire Strings un dictionnaire/liste des mots masculins, féminins, pluriels etc. ~~Dans cette version française, si un fichier contient le tag `[..._possessive]`, c'est **une erreur**...~~ 
+- **MAJ 05/03/2020:** le test `{X_gender ? : : }` n'est pas disponible dans certaine partie du jeu (QuestScript, TaleDef et RulePack). 
+- **Si le mot objet est visible**, mettre directement le déterminant possessif correspondant son, sa ou ses. Par exemple, `son groupe`, `sa tête`, `ses alliés`.
+- **Si le mot objet est un marqueur d'argument dans le texte**, on peut utiliser `{X_possessive}` sur l'**objet** possédé et non le **sujet** possesseur. Exemple, soit la phrase à traduire de l'anglais :
+      `[PAWN_...] puts [PAWN_possessive] [OBJECT_...] on [PAWN_possessive] head.`
+Cela devient
+      `[PAWN_...] a mis [OBJECT_possessive] [OBJECT_...] sur sa tête.`
+au lieu de (ce qui est une erreur en français !)
+      `[PAWN_...] a mis [PAWN_possessive] [OBJET_...] sur sa tête.`
+- Le déterminant possessif se traduit toujours par "ses" devant un `[X_labelPlural]` (ou un marqueur [...] quelconque si on est sûr que ce sera bien un mot au pluriel).
+
 </details>
 
 **Comment utiliser le nom d'une créature (colon ou autre) dans une traduction ?**

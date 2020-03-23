@@ -9,7 +9,7 @@ Pour faire tout çà en même temps, Visual Studio Code a été indiqué sur le 
 #### Éditeur de texte compatible XML
 - [SublimeText](https://www.sublimetext.com/)
 - [Atom.io](https://atom.io/)
-- [Notepad++](https://notepad-plus-plus.org/fr/)
+- [Notepad++](https://notepad-plus-plus.org/)
 
 #### Comparateur de fichiers
 Les meilleurs choix sont ceux qui permettent d'éditer les différences directement, et qui sont automatiquement gérés par git en les configurant avec `git config --global merge.tool XXX` et `git config --global diff.tool XXX`. Vous avez le [choix](https://stackoverflow.com/questions/137102/whats-the-best-visual-merge-tool-for-git#137141) ici aussi, des outils bien pro à ceux assez simples et gratuits : 

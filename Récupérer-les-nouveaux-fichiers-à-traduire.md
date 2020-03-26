@@ -29,4 +29,12 @@ la manière suivante :
 6. Le bouton `Nettoyer des fichiers de traduction` corrige et rajoute les nouvelles traductions dans le répertoire de langue (donc dans RimWorld-fr ).
 6. Les modifications peuvent être pousser sur GitHub directement (avec `git push` ou votre logiciel git préféré).
 
-**Note. Comment créer un lien symbolique sous Windows/Mac :** TODO par quelqu'un? (Je n'ai pas ces systèmes sous-la main et il faut valider que çà fonctionne bien). 
+**Note. Comment créer un lien symbolique sous Windows/Mac :**
+
+SOUS WINDOWS:
+1. Télécharger et installer Link Shell Extension  https://discordapp.com/channels/683699450656718852/683699450660913250/689797866620977195 en suivant les étapes très simple de la partie "Installation" en ayant les droits d'Administrateur.
+2. suivre les étapes de la partie "Utilisation de Link Shell Extension":
+   - sélectionner les fichiers du dossier Core précédemment télécharger, clic droit "Prendre comme cible du lien" puis clic droit sur le dossier destinataire "Coller" > un lien symbolique.
+   -idem pour les fichiers du dossier Royalty .
+
+SOUS MAC:  (TODO a compléter par quelqu’un jouant sous MAC). 

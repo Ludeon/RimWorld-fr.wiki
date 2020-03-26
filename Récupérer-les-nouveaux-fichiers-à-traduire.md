@@ -32,7 +32,7 @@ la manière suivante :
 **Note. Comment créer un lien symbolique sous Windows/Mac :**
 
 SOUS WINDOWS:
-1. Télécharger et installer Link Shell Extension  http://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe  en suivant les étapes très simple de la partie "Installation" en ayant les droits d'Administrateur.
+1. Télécharger et installer Link Shell Extension  http://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe  en suivant les étapes très simple de la partie "Installation" que vous trouverez ici https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension_fr.html.
 2. suivre les étapes de la partie "Utilisation de Link Shell Extension":
    - sélectionner les fichiers du dossier Core précédemment télécharger, clic droit "Prendre comme cible du lien" puis clic droit sur le dossier destinataire "Coller" > un lien symbolique.
    -idem pour les fichiers du dossier Royalty .

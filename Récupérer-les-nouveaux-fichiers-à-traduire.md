@@ -38,6 +38,6 @@ SOUS WINDOWS:
 
    - sélectionner les fichiers du dossier Core précédemment télécharger sur Git et se trouvant normalement dans le répertoire ZZZ git clone, clic droit "Prendre comme cible du lien" puis clic droit sur le dossier destinataire "Coller" > un lien symbolique.
 
-   -idem pour les fichiers du dossier Royalty .
+   - idem pour les fichiers du dossier Royalty .
 
 SOUS MAC:  (TODO a compléter par quelqu’un jouant sous MAC). 
